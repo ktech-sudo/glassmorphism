@@ -1,0 +1,51 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: Poppins,sans-serif;
+  color: white;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+  background: url(images/gradient-background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.container{
+  height: 325px;
+  width: 275px;
+  background-color: rgba(255,255,255,0.0125);
+  backdrop-filter: blur(10px);
+  border-radius: 10%;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 8px 20px rgba(0, 6, 90, 0.3);
+}
+.image-contanier{
+  display: flex;
+  justify-content: center;
+}
+.main-character{
+  margin-top: 10px;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+}
+
+h1{
+  text-align: center;
+  font-size: 25px;
+  margin: 5px 8px;
+}
+p{
+  font-size: 10px;
+  padding: 10px;
+}
+.butn{
+  margin-left: 80px;
+}
